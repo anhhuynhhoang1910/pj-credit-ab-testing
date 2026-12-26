@@ -26,7 +26,7 @@ Dự án mô phỏng thử nghiệm **A/B Testing trong 14 ngày** (`01/11/2026 
 ## 3\. Khuyến nghị kinh doanh
 
 ```
-\[assets/dashboard\_pj\_ab\_testing.png]
+[assets/dashboard\_pj\_ab\_testing.png]
 ```
 
 * **Áp dụng ngay Bản B** cho nhóm **`Low` \& `Medium` (11.863 khách)** → thu hồi đúng hạn thêm **\~5,43 tỷ VNĐ/kỳ** mà không làm tăng khiếu nại (`p = 0,608`).
