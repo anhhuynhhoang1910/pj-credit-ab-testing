@@ -26,7 +26,7 @@ Dự án mô phỏng thử nghiệm **A/B Testing trong 14 ngày** (`01/11/2026 
 ## 3\. Khuyến nghị kinh doanh
 
 ```
-[assets/dashboard\_pj\_ab\_testing.png]
+[assets/dashboard_pj_ab_testing.png]
 ```
 
 * **Áp dụng ngay Bản B** cho nhóm **`Low` \& `Medium` (11.863 khách)** → thu hồi đúng hạn thêm **\~5,43 tỷ VNĐ/kỳ** mà không làm tăng khiếu nại (`p = 0,608`).
@@ -44,22 +44,22 @@ Dự án mô phỏng thử nghiệm **A/B Testing trong 14 ngày** (`01/11/2026 
 
 2. **Chạy 3 sổ tay trên Google Colab (theo thứ tự):**
 
-   * `notebooks/generate\_data\_pj\_ab\_testing.ipynb` → sinh `15.250` dòng thô (5 lỗi thực tế).
-   * `notebooks/cleaning\_pj\_ab\_testing.ipynb` → làm sạch còn **`14.822`** dòng sạch (`data/processed/clean\_credit\_pj\_ab\_testing.csv`).
-   * `notebooks/analysis\_pj\_ab\_testing.ipynb` → kiểm định SRM, Z-test, CI 95% và xuất `summary\_by\_tier\_pj\_ab\_testing.csv`.
-3. **Nạp SQL Server:** Tạo database `CreditCardAB`, import 2 tệp CSV trong `data/processed/` và chạy `sql/load\_and\_view\_pj\_ab\_testing.sql` để tạo View `dbo.vw\_ab\_powerbi`.
-4. **Mở báo cáo Power BI:** Mở `powerbi/dashboard\_pj\_ab\_testing.pbix` → vào `Transform data → Data source settings` đổi tên SQL Server thành tên máy bạn rồi bấm **Refresh**.
+   * `notebooks/generate_data_pj_ab_testing.ipynb` → sinh `15.250` dòng thô (5 lỗi thực tế).
+   * `notebooks/cleaning_pj_ab_testing.ipynb` → làm sạch còn **`14.822`** dòng sạch (`data/processed/clean_credit_pj_ab_testing.csv`).
+   * `notebooks/analysis_pj_ab_testing.ipynb` → kiểm định SRM, Z-test, CI 95% và xuất `summary_by_tier_pj_ab_testing.csv`.
+3. **Nạp SQL Server:** Tạo database `CreditCardAB`, import 2 tệp CSV trong `data/processed/` và chạy `sql/load_and_view_pj_ab_testing.sql` để tạo View `dbo.vw_ab_powerbi`.
+4. **Mở báo cáo Power BI:** Mở `powerbi/dashboard_pj_ab_testing.pbix` → vào `Transform data → Data source settings` đổi tên SQL Server thành tên máy bạn rồi bấm **Refresh**.
 
 ## 5\. Cấu trúc thư mục
 
 ```text
-├── assets/dashboard\_pj\_ab\_testing.png
+├── assets/dashboard_pj_ab_testing.png
 ├── data/
-│   ├── raw/         (raw\_data\_pj\_credit\_ab\_testing.csv)
-│   └── processed/   (clean\_credit\_pj\_ab\_testing.csv, summary\_by\_tier\_pj\_ab\_testing.csv)
-├── notebooks/       (generate\_data\_pj\_ab\_testing.ipynb, cleaning\_pj\_ab\_testing.ipynb, analysis\_pj\_ab\_testing.ipynb)
-├── powerbi/         (dashboard\_pj\_ab\_testing.pbix)
-├── sql/             (load\_and\_view\_pj\_ab\_testing.sql)
+│   ├── raw/         (raw_data_pj_credit_ab_testing.csv)
+│   └── processed/   (clean_credit_pj_ab_testing.csv, summary_by_tier_pj_ab_testing.csv)
+├── notebooks/       (generate_data_pj_ab_testing.ipynb, cleaning_pj_ab_testing.ipynb, analysis_pj_ab_testing.ipynb)
+├── powerbi/         (dashboard_pj_ab_testing.pbix)
+├── sql/             (load_and_view_pj_ab_testing.sql)
 ├── .gitignore
 └── README.md
 ```
