@@ -1,0 +1,25 @@
+# Python & Jupyter / Colab
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+.env
+
+# Dữ liệu tạm / file Excel đang mở
+~$*
+*.tmp
+*.log
+
+# Power BI backup & cache tạm
+*.pbix.bak
+*.pbit.bak
+
+# Hệ điều hành (Windows / macOS)
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Trình soạn thảo (VS Code)
+.vscode/

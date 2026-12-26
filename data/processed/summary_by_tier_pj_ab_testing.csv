@@ -1,0 +1,4 @@
+﻿risk_tier,total_users,users_A,users_B,rate_A_pct,rate_B_pct,diff_pp,z_stat,p_value,avg_balance_vnd,est_early_cash_vnd,decision
+Low,5841,3021,2820,90.0,93.05,3.05,4.1659,3e-05,7987052.0,1421187582.0,Áp dụng Bản B
+Medium,6022,2974,3048,67.15,75.49,8.34,7.1614,0.0,7984904.0,4011981696.0,Áp dụng Bản B
+High,2922,1474,1448,44.23,45.37,1.14,0.6193,0.5357,8016786.0,0.0,Giữ nguyên / Gọi điện hỗ trợ
