@@ -1,4 +1,4 @@
-# End-to-End Credit Card Early-Payment Reminder A/B Testing
+# DỰ ÁN: PHÂN TÍCH A/B TESTING: TỐI ƯU CHIẾN DỊCH NHẮC NỢ SỚM THẺ TÍN DỤNG BẰNG NÚT THANH TOÁN 1 CHẠM
 
 Dự án phân tích thử nghiệm **A/B Testing tối ưu chiến dịch nhắc nợ sớm thẻ tín dụng** theo quy trình End-to-End trong 14 ngày (`01/11/2026 – 14/11/2026`), nhắc nợ trước hạn 3 ngày: từ mô phỏng dữ liệu có lỗi thực tế, làm sạch bằng Python, kiểm định thống kê, nạp dữ liệu lên SQL Server đến trực quan hóa trên Power BI Dashboard.
 
